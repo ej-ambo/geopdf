@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\Exercise03_DisplayLayers.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\Exercise03_DisplayLayers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\Exercise03_DisplayLayers.csproj",
+        "projectName": "Exercise03_DisplayLayers",
+        "projectPath": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\Exercise03_DisplayLayers.csproj",
+        "packagesPath": "C:\\Users\\ej2430\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ej2430\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net481": {
+          "dependencies": {
+            "Esri.ArcGISRuntime.WPF": {
+              "target": "Package",
+              "version": "[200.8.0, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|c:\\users\\ej2430\\source\\repos\\geopdf\\exercise03_displaylayers\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|solutionrelative:exercise03_displaylayers\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|C:\\Users\\ej2430\\source\\repos\\geoPDF\\exercise03_displaylayers\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|solutionrelative:exercise03_displaylayers\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|C:\\Users\\ej2430\\source\\repos\\geoPDF\\exercise03_displaylayers\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{62431355-E5B0-4C7C-A99B-6163CB97D96C}|Exercise03_DisplayLayers\\geoPDF.csproj|solutionrelative:exercise03_displaylayers\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\App.config",
+              "RelativeDocumentMoniker": "Exercise03_DisplayLayers\\App.config",
+              "ToolTip": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\App.config",
+              "RelativeToolTip": "Exercise03_DisplayLayers\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-11T14:58:48.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Exercise03_DisplayLayers\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\MainWindow.xaml",
+              "RelativeToolTip": "Exercise03_DisplayLayers\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T05:41:34.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Exercise03_DisplayLayers\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ej2430\\source\\repos\\geoPDF\\Exercise03_DisplayLayers\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Exercise03_DisplayLayers\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T04:42:33.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 122,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
